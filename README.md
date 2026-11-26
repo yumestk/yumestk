@@ -24,24 +24,16 @@
 />
 
 
-### 👾 About Me
+### 🌸 Open Source Contributions
 
-- 👨‍💻 Love Coding
-- 🤖 AI Explorer
-- 📖 Visual Novel Lover
-- 🌙 Night Owl
+**[Getty](https://github.com/AlexStocks/getty)** · 2 merged PRs
 
-### 🌸 Open Source
+- [#168](https://github.com/AlexStocks/getty/pull/168) Fix shutdown deadlock in startup callbacks
+- [#163](https://github.com/AlexStocks/getty/pull/163) Free client pool slots after session reset
 
-- ✅ **Apache Dubbo-go**
-  - [#3776](https://github.com/apache/dubbo-go/pull/3776)
+**[Apache Dubbo-go](https://github.com/apache/dubbo-go)** · 1 merged PR
 
-### 🚀 Currently Working On
-
-- 🥂 High-Concurrency Systems
-- 🌱 Go / Distributed Systems / Cloud-Native
-
-
+- [#3776](https://github.com/apache/dubbo-go/pull/3776) Report invalid OpenAPI generator options
 
 <br clear="both" />
 
