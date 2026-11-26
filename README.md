@@ -24,16 +24,16 @@
 />
 
 
-### 🌸 Open Source Contributions
+### 🌸 Open Source
 
 **[Getty](https://github.com/AlexStocks/getty)** · 2 merged PRs
 
-- [#168](https://github.com/AlexStocks/getty/pull/168) Fix shutdown deadlock in startup callbacks
-- [#163](https://github.com/AlexStocks/getty/pull/163) Free client pool slots after session reset
+- [#168](https://github.com/AlexStocks/getty/pull/168) Fix startup shutdown deadlock
+- [#163](https://github.com/AlexStocks/getty/pull/163) Reclaim reset sessions’ pool slots
 
-**[Apache Dubbo-go](https://github.com/apache/dubbo-go)** · 1 merged PR
+**[Apache Dubbo-go](https://github.com/apache/dubbo-go)** · 1 PR
 
-- [#3776](https://github.com/apache/dubbo-go/pull/3776) Report invalid OpenAPI generator options
+- [#3776](https://github.com/apache/dubbo-go/pull/3776) Report invalid OpenAPI options
 
 <br clear="both" />
 
