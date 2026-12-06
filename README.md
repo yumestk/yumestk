@@ -41,7 +41,7 @@
 ## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://yourinsights.vercel.app/api/insight?username=yumestk&theme=radical&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true" alt="yumestk stats card" width="100%" />
+  <img src="https://yourinsights.vercel.app/api/insight?username=yumestk&theme=tokyonight&graph=false&languages=true&streak=false&stats=true&header=false&summary=false&profile=false&border=true" alt="yumestk's GitHub Insights" />
 </p>
 
 ---
