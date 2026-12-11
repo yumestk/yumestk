@@ -26,10 +26,15 @@
 
 ### 🌸 Open Source
 
-**[Getty](https://github.com/AlexStocks/getty)** · 2 merged PRs
+**[Getty](https://github.com/AlexStocks/getty)** · 3 PRs
 
+- [#210](https://github.com/AlexStocks/getty/pull/210) Keep TCP batch writes atomic
 - [#168](https://github.com/AlexStocks/getty/pull/168) Fix startup shutdown deadlock
 - [#163](https://github.com/AlexStocks/getty/pull/163) Reclaim reset sessions’ pool slots
+
+**[PowerContext](https://github.com/oceanbase/powercontext)** · 1 PR
+
+- [#2980](https://github.com/oceanbase/powercontext/pull/2980) Parse PPTX with slide provenance
 
 **[Apache Dubbo-go](https://github.com/apache/dubbo-go)** · 1 PR
 
