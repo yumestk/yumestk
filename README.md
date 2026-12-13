@@ -27,7 +27,7 @@
 ### 🌸 Open Source
 
 <details>
-<summary>**[Getty](https://github.com/AlexStocks/getty)** · 3 PRs</summary>
+<summary><strong><a href="https://github.com/AlexStocks/getty">Getty</a></strong> · 3 PRs</summary>
 
 - [#210](https://github.com/AlexStocks/getty/pull/210) Keep TCP batch writes atomic
 - [#168](https://github.com/AlexStocks/getty/pull/168) Fix startup shutdown deadlock
@@ -36,14 +36,14 @@
 </details>
 
 <details>
-<summary>**[PowerContext](https://github.com/oceanbase/powercontext)** · 1 PR</summary>
+<summary><strong><a href="https://github.com/oceanbase/powercontext">PowerContext</a></strong> · 1 PR</summary>
 
 - [#2980](https://github.com/oceanbase/powercontext/pull/2980) Parse PPTX with slide provenance
 
 </details>
 
 <details>
-<summary>**[Apache Dubbo-go](https://github.com/apache/dubbo-go)** · 1 PR</summary>
+<summary><strong><a href="https://github.com/apache/dubbo-go">Apache Dubbo-go</a></strong> · 1 PR</summary>
 
 - [#3776](https://github.com/apache/dubbo-go/pull/3776) Report invalid OpenAPI options
 
